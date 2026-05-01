@@ -1,0 +1,12 @@
+# Claude Code per-machine settings (never share)
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
